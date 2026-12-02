@@ -1,0 +1,75 @@
+/* 3.1.44 — presentación administrativa. Sin llamadas, dependencias ni reglas de negocio. */
+.mip-premium-admin{--elite-panel:var(--superficie);--elite-ink:color-mix(in srgb,var(--primario) 38%,#161616);--elite-selected:color-mix(in srgb,var(--acento) 38%,#161616);--elite-icon-fg:color-mix(in srgb,var(--acento) 35%,var(--texto));--elite-line:color-mix(in srgb,var(--acento) 17%,var(--borde));--elite-tint:color-mix(in srgb,var(--acento) 8%,var(--superficie));--elite-shadow:0 7px 24px color-mix(in srgb,var(--texto) 7%,transparent);background:var(--fondo);background:radial-gradient(ellipse at 90% 0%,var(--acento-suave),transparent 40%),var(--fondo)}
+.mip-premium-admin #app .cabecera{background:var(--superficie);border-bottom:1px solid var(--elite-line);padding-top:calc(12px + var(--arriba));padding-bottom:12px}
+.mip-premium-admin #app .marca-logo{width:44px;height:44px;border:1px solid var(--elite-line);border-radius:14px}
+.mip-premium-admin #app .marca-nombre{font-size:clamp(16px,4vw,20px);font-weight:800}
+.mip-premium-admin #app .selector-local{background-color:var(--elite-tint);border-radius:12px}
+.mip-premium-admin #app .mip-avisos{background:var(--elite-tint);border-color:var(--elite-line)}
+.mip-premium-admin #contenido{padding-top:20px}
+.mip-premium-admin #contenido .titulo{font-size:clamp(27px,5vw,34px);line-height:1.15}
+.mip-premium-admin #contenido .bienvenida{background:var(--elite-ink);color:white;border:0;border-radius:24px;box-shadow:0 10px 30px color-mix(in srgb,var(--primario) 25%,transparent);padding:24px;position:relative;overflow:hidden;isolation:isolate}
+.mip-premium-admin #contenido .bienvenida::after{width:260px;height:260px;right:-85px;top:-75px;background:radial-gradient(circle,var(--elite-selected),transparent 72%);opacity:.7;z-index:-1;pointer-events:none}
+.mip-premium-admin #contenido .bienvenida h2{font-size:clamp(28px,6vw,44px);letter-spacing:-.05em;line-height:1.1;margin:10px 0}
+.mip-premium-admin #contenido .bienvenida p{color:rgba(255,255,255,.88)}
+.elite-kicker{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:800;color:white;border:1px solid rgba(255,255,255,.35);padding:5px 10px;border-radius:999px}
+.elite-contexto{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding:12px 14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);border-radius:13px;flex-wrap:wrap}
+.elite-contexto span{font-size:12px}.elite-contexto strong{font-size:15px;overflow-wrap:anywhere}
+.mip-premium-admin #contenido .btn-enlace-clientes{background:var(--elite-panel);color:var(--texto);border:1px solid var(--elite-line);box-shadow:var(--elite-shadow);margin-top:14px}
+.mip-premium-admin #contenido .btn-enlace-clientes>span:first-child{background:var(--acento-suave);width:48px;height:48px;display:grid;place-items:center;border-radius:12px;flex:none;font-size:24px}
+.mip-premium-admin #contenido .elite-seccion{font-size:21px;letter-spacing:-.04em}
+.mip-premium-admin #contenido .elite-modulos{gap:12px}
+.mip-premium-admin #contenido .elite-modulos .modulo{min-height:162px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:11px;padding:17px;border-radius:20px;position:relative;box-shadow:var(--elite-shadow);border:1px solid var(--elite-line)}
+.mip-premium-admin #contenido .elite-modulos .modulo>div[style]{width:100%;flex:initial!important}
+.mip-premium-admin #contenido .elite-modulos .modulo>span[aria-hidden=true]{position:absolute;right:15px;top:16px;pointer-events:none}
+.mip-premium-admin #contenido .elite-modulos .modulo h3{font-size:17px;letter-spacing:-.035em}
+.mip-premium-admin #contenido .elite-modulos .modulo p{font-size:13px;line-height:1.4}
+.mip-premium-admin #contenido .elite-modulos .modulo-ico{background:var(--acento-suave);color:var(--elite-icon-fg);width:54px;height:54px;border-radius:16px}
+.mip-premium-admin #app .navegacion{background:var(--elite-ink);color:#fff;border-color:transparent}
+.mip-premium-admin #app .nav-btn{color:rgba(255,255,255,.78);border-radius:13px}
+.mip-premium-admin #app .nav-btn[aria-current=page]{background:var(--elite-selected);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.65)}
+.mip-premium-admin #app .nav-btn:focus-visible{outline-color:#fff}
+.mip-premium-admin #contenido .elite-catalogo-resumen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.mip-premium-admin .elite-catalogo-resumen>div{border:1px solid var(--elite-line);background:var(--elite-panel);border-radius:15px;padding:12px;box-shadow:var(--elite-shadow);min-width:0}
+.mip-premium-admin .elite-catalogo-resumen strong{display:block;font-size:clamp(23px,6vw,32px);font-weight:800;letter-spacing:-.04em;line-height:1.15}
+.mip-premium-admin .elite-catalogo-resumen span{display:block;font-size:12px;color:var(--texto-2);line-height:1.3;margin-top:6px}
+.mip-premium-admin .elite-categoria{font-size:18px;letter-spacing:-.025em;display:flex;align-items:center;gap:8px}
+.mip-premium-admin .elite-categoria::before{content:"";width:5px;height:20px;border-radius:4px;background:var(--acento);flex:none}
+.mip-premium-admin #mn-cuerpo .elite-platos .plato-admin{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:10px 12px;padding:13px;box-shadow:var(--elite-shadow);border-color:var(--elite-line)}
+.mip-premium-admin #mn-cuerpo .elite-platos .miniatura{width:96px;height:96px;border-radius:13px;grid-row:1}
+.mip-premium-admin #mn-cuerpo .elite-platos .item-cuerpo{grid-column:2/-1;min-width:0}
+.mip-premium-admin #mn-cuerpo .elite-platos .item-titulo{font-size:16px;line-height:1.25}
+.mip-premium-admin .elite-precio{font-size:21px;font-weight:800;letter-spacing:-.04em;line-height:1.3;margin:3px 0;color:var(--texto)}
+.mip-premium-admin .elite-plato-etiquetas{display:flex;gap:4px;flex-wrap:wrap;margin-top:5px}
+.mip-premium-admin .elite-plato-etiquetas .etiqueta{font-size:11px;padding:3px 7px}
+.mip-premium-admin #mn-cuerpo .elite-platos .interruptor{grid-column:1/3;justify-self:start;margin:0;background:var(--elite-tint);padding:0 10px;border-radius:10px;gap:8px}
+.mip-premium-admin #mn-cuerpo .elite-platos .plato-admin>.btn{grid-column:3;justify-self:end;margin:0;padding:0 18px;background:var(--elite-ink);color:#fff}
+.mip-premium-admin #mn-cuerpo .elite-platos .plato-admin:has([data-agotado]:checked){border:2px solid var(--error)}
+.mip-premium-admin #mn-cuerpo .elite-platos .plato-admin:has([data-agotado]:checked) .interruptor{background:color-mix(in srgb,var(--error) 14%,var(--superficie));color:var(--texto)}
+.mip-premium-admin #contenido .elite-config-secciones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:9px;padding:0;margin:0 0 18px}
+.mip-premium-admin #contenido .elite-config-secciones .pestana{text-align:left;display:grid;grid-template-columns:1fr;align-content:start;white-space:normal;min-height:104px;padding:13px;border-radius:16px;box-shadow:var(--elite-shadow);border:1px solid var(--elite-line);color:var(--texto)}
+.mip-premium-admin .elite-config-icono{display:block;font-size:24px;line-height:1.15;margin-bottom:7px;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.mip-premium-admin #contenido .elite-modulos .modulo-ico{font-size:27px;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.mip-premium-admin #app .nav-btn .ico{font-size:23px;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.mip-premium-admin .elite-config-titulo{font-size:14px;font-weight:800}
+.mip-premium-admin .elite-config-secciones small{font-size:11px;font-weight:600;line-height:1.25;margin-top:3px;color:var(--texto-2)}
+.mip-premium-admin #contenido .elite-config-secciones .pestana[aria-selected=true]{background:var(--elite-ink);color:white;border-color:var(--elite-ink)}
+.mip-premium-admin .elite-config-secciones .pestana[aria-selected=true] small{color:rgba(255,255,255,.83)}
+.mip-premium-admin #cfg-cuerpo .tarjeta,.mip-premium-admin #mn-cuerpo #form-ajustes,.mip-premium-admin #mo-cuerpo .tarjeta{border:1px solid var(--elite-line);box-shadow:var(--elite-shadow);border-radius:20px;padding:18px}
+.mip-premium-admin #cfg-cuerpo .tarjeta h3,.mip-premium-admin #mn-cuerpo #form-ajustes h3{font-size:20px;letter-spacing:-.035em;border-bottom:1px solid var(--elite-line);padding-bottom:12px}
+.mip-premium-admin #cfg-cuerpo .item,.mip-premium-admin #mn-cuerpo .banco-admin{box-shadow:var(--elite-shadow);border:1px solid var(--elite-line)}
+.mip-premium-admin #mo-cuerpo .miniatura{width:66px;height:66px;border-radius:15px}
+.mip-premium-admin #contenido .columna{background:var(--elite-tint);border:1px solid var(--elite-line);border-radius:19px;padding:10px}
+.mip-premium-admin #contenido .columna-cabeza{padding:12px 5px 14px;border-bottom:1px solid var(--elite-line);margin-bottom:10px}
+.mip-premium-admin #contenido .columna-cabeza .cuenta{font-size:17px;box-shadow:var(--elite-shadow)}
+.mip-premium-admin #contenido .pedido{border-radius:17px;box-shadow:var(--elite-shadow);gap:9px;padding:14px}
+.mip-premium-admin #contenido .pedido.atrasado{border-color:var(--error);box-shadow:0 0 0 2px color-mix(in srgb,var(--error) 30%,transparent)}
+.mip-premium-admin #contenido .pedido-top{border-bottom:1px solid var(--elite-line);padding-bottom:9px}
+.mip-premium-admin #contenido .pedido-total{font-size:20px;letter-spacing:-.035em}
+.mip-premium-admin #contenido .pedido-items{background:var(--elite-tint);padding:10px;border-radius:10px}
+.mip-premium-admin #contenido .cifra{border-radius:19px;box-shadow:var(--elite-shadow);border-color:var(--elite-line);padding:17px}
+.mip-premium-admin #contenido .cifra .valor{font-size:clamp(24px,4vw,31px);font-variant-numeric:tabular-nums}
+.mip-premium-admin #contenido .tarjeta.insumo,.mip-premium-admin #contenido .tarjeta.turno{box-shadow:var(--elite-shadow);border-radius:19px}
+@media(min-width:360px){.mip-premium-admin #contenido .elite-modulos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.mip-premium-admin #contenido .elite-modulos{grid-template-columns:repeat(3,minmax(0,1fr))}.mip-premium-admin #contenido .elite-config-secciones{grid-template-columns:repeat(3,minmax(0,1fr))}.mip-premium-admin #mn-cuerpo .elite-platos{grid-template-columns:repeat(2,minmax(0,1fr))}.mip-premium-admin #contenido .bienvenida{padding:32px}.mip-premium-admin #app .navegacion{box-shadow:5px 0 22px color-mix(in srgb,var(--primario) 18%,transparent)}}
+@media(max-width:359px){.mip-premium-admin #mn-cuerpo .elite-platos .plato-admin{grid-template-columns:72px minmax(0,1fr) auto;gap:8px}.mip-premium-admin #mn-cuerpo .elite-platos .miniatura{width:72px;height:72px}.mip-premium-admin #contenido .elite-catalogo-resumen>div{padding:9px}}
+@media(prefers-reduced-motion:reduce){.mip-premium-admin *{animation:none!important;transition:none!important}}
