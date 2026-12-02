@@ -1,0 +1,12 @@
+MiPedido — paquete de instalación · MisapedidosJoseph
+Versión de pantalla: 3.1.70
+
+ESTE PAQUETE YA TRAE LA DIRECCIÓN DEL NEGOCIO. No hay que editar ningún archivo.
+
+1. Suba TODO el contenido de esta carpeta a su alojamiento (GitHub Pages, Cloudflare Pages u otro).
+2. Abra la dirección del sitio y entre a /instalar.html.
+3. Revise el diagnóstico, escriba el nombre del negocio y cree el usuario del dueño.
+4. Ingrese a la aplicación con ese usuario.
+
+La carpeta «script» trae el código del servidor (Codigo.gs). Solo se pega si la hoja plantilla aún no lo tiene.
+Cada negocio debe tener su propia hoja de Google y su propio script publicado.
